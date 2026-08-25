@@ -76,6 +76,3 @@ All models are evaluated on accuracy, precision, recall, and F1-score, with resu
 - Experiment with word embeddings (Word2Vec, GloVe) or transformer-based models (BERT)
 - Deploy the best-performing model as an API or web app
 
-## License
-
-This project is open source and available under the [MIT License](LICENSE).
