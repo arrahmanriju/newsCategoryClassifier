@@ -57,8 +57,8 @@ pip install pandas numpy matplotlib seaborn scikit-learn imbalanced-learn nltk
 
 1. Clone the repo:
    ```bash
-   git clone https://github.com/arrahmanriju/<repo-name>.git
-   cd <repo-name>
+   git clone https://github.com/arrahmanriju/newsCategoryClassifier.git
+   cd <newsCategoryClassifier>
    ```
 2. Place the dataset (`news_category_dataset.csv`) in the project directory and update the path in the notebook if needed.
 3. Open and run `newsCategoryClassifier.ipynb` in Jupyter Notebook / JupyterLab / Google Colab.
